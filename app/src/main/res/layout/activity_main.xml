@@ -8,10 +8,12 @@
 
     <TextView
         android:id="@+id/title"
-        android:text="Калькулятор перемычек"
-        android:textSize="24sp"
         android:layout_width="wrap_content"
-        android:layout_height="wrap_content"/>
+        android:layout_height="wrap_content"
+        android:text="Калькулятор перемычек"
+        android:layout_margin="6pt"
+        android:fontFamily="sans-serif-smallcaps"
+        android:textSize="30dp" />
 
     <Spinner
         android:id="@+id/spinner"
@@ -37,7 +39,7 @@
     <TextView
         android:id="@+id/result"
         android:text=""
-        android:textSize="18sp"
+        android:textSize="24dp"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="24dp"/>
